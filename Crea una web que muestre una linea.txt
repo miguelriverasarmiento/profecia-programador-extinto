@@ -1,0 +1,1 @@
+Crea una web que muestre una linea del tiempo desde la aparición de chatGPT a la actualidad, donde aparezcan predicciones realizadas por CEO y figuras relevantes de la tegnologia que hablen sobre como los programadores iban a desaparecer y como se equivocaron ya que solo buscaban favorecer la expectativa por sus empresas. Utiliza Next.js y context 7.
